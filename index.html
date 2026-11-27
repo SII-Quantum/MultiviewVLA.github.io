@@ -7,29 +7,22 @@
   <meta name="keywords" content="Robot Policy Learning, Vision-Language-Action, Diffusion">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>UniviewVLA: A Unified Multiview Vision-Language-Action Model with World Modeling</title>
-
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="UniviewVLA: A Unified Multiview Vision-Language-Action Model with World Modeling">
   <meta name="twitter:description" content="UniviewVLA: A Unified Multiview Vision-Language-Action Model with World Modeling">
-
   <link rel="stylesheet" href="styles.css">
-  
+
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-
     function gtag() {
       dataLayer.push(arguments);
     }
-
     gtag('js', new Date());
-
     gtag('config', 'G-PYVRSFMDRL');
   </script>
-
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
         rel="stylesheet">
-
   <link rel="stylesheet" href="./static/css/bulma.min.css">
   <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
   <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
@@ -45,7 +38,6 @@
   <script src="./static/js/index.js"></script>
 </head>
 <body>
-
 <nav class="navbar" role="navigation" aria-label="main navigation">
   <div class="navbar-brand">
     <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
@@ -62,12 +54,8 @@
       </span>
       </a>
     </div>
-
   </div>
 </nav>
-
-
-
 
 <section class="hero">
   <div class="hero-body">
@@ -75,7 +63,7 @@
       <div class="columns is-centered">
         <div class="column has-text-centered">
           <h1 class="title is-1 publication-title">UniviewVLA: A Unified Multiview Vision-Language-Action Model<br>with World Modeling</h1>
-          
+
           <div class="is-size-5 publication-authors">
             <span class="author-block">Tao Xu<sup>1,2</sup>,</span>
             <span class="author-block">Runhao Zhang<sup>2</sup>,</span>
@@ -102,7 +90,6 @@
 
           <div class="column has-text-centered">
             <span class="link-block">
-
               <a href="UniviewVLA.pdf" class="external-link button is-normal is-rounded is-dark">
                 <span class="icon">
                     <svg class="svg-inline--fa fa-file-pdf fa-w-12" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="file-pdf" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg=""><path fill="currentColor" d="M181.9 256.1c-5-16-4.9-46.9-2-46.9 8.4 0 7.6 36.9 2 46.9zm-1.7 47.2c-7.7 20.2-17.3 43.3-28.4 62.7 18.3-7 39-17.2 62.9-21.9-12.7-9.6-24.9-23.4-34.5-40.8zM86.1 428.1c0 .8 13.2-5.4 34.9-40.2-6.7 6.3-29.1 24.5-34.9 40.2zM248 160h136v328c0 13.3-10.7 24-24 24H24c-13.3 0-24-10.7-24-24V24C0 10.7 10.7 0 24 0h200v136c0 13.2 10.8 24 24 24zm-8 171.8c-20-12.2-33.3-29-42.7-53.8 4.5-18.5 11.6-46.6 6.2-64.2-4.7-29.4-42.4-26.5-47.8-6.8-5 18.3-.4 44.1 8.1 77-11.6 27.6-28.7 64.6-40.8 85.8-.1 0-.1.1-.2.1-27.1 13.9-73.6 44.5-54.5 68 5.6 6.9 16 10 21.5 10 17.9 0 35.7-18 61.1-61.8 25.8-8.5 54.1-19.1 79-23.2 21.7 11.8 47.1 19.5 64 19.5 29.2 0 31.2-32 19.7-43.4-13.9-13.6-54.3-9.7-73.6-7.2zM377 105L279 7c-4.5-4.5-10.6-7-17-7h-6v128h128v-6.1c0-6.3-2.5-12.4-7-16.9zm-74.1 255.3c4.1-2.7-2.5-11.9-42.8-9 37.1 15.8 42.8 9 42.8 9z"></path></svg><!-- <i class="fas fa-file-pdf"></i> Font Awesome fontawesome.com -->
@@ -110,26 +97,21 @@
                 <span>Paper</span>
               </a>
             </span>
-
             <span class="link-block">
-
               <a href="./" class="external-link button is-normal is-rounded is-dark">
-
                 <span>arXiv</span>
               </a>
             </span>
-
-              <span class="link-block">
-                <a href="./"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                      <i class="fab fa-github"></i>
-                  </span>
-                  <span>Code</span>
-                  </a>
-              </span>
-            </div>
-
+            <span class="link-block">
+              <a href="https://github.com/sii-pilab/Uniview-VLA"
+                 class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                    <i class="fab fa-github"></i>
+                </span>
+                <span>Code</span>
+              </a>
+            </span>
+          </div>
         </div>
       </div>
     </div>
@@ -156,10 +138,6 @@
     </div>
   </div>
 </section>
-
-
-
-
 
 <section class="section">
   <div class="container is-max-desktop">
@@ -285,7 +263,6 @@
           The unused left-wrist camera is repurposed as an additional side-view camera by placing it at a task-specific viewpoint using an extension cable.
           We collect 100 demonstrations for each task. The real-robot multiview setup is shown below, and the videos show UniviewVLA rollouts.
         </p>
-
         <div class="columns is-centered real-robot-video-grid" style="margin-top: 1.5rem; margin-bottom: 1rem;">
           <div class="column is-half has-text-centered">
             <h4 class="title is-5">Oreo-to-Plate</h4>
@@ -300,7 +277,6 @@
             </video>
           </div>
         </div>
-
         <figure class="appendix-figure">
           <img class="img-fluid" alt="Real-robot multiview setup" src="./static/images/real_robot_multiview.png">
           <figcaption class="figure-caption has-text-centered">
@@ -319,14 +295,12 @@
         <p class="content has-text-justified">
           For standard simulation benchmarks, we obtain multiview supervision by replaying recorded demonstrations with additional workspace cameras in the simulator. LIBERO uses 60&deg;, 120&deg;, 240&deg;, 300&deg;, and overhead views, as shown below. Since the rear tabletop side in CALVIN is mostly redundant or weakly informative, we use more widely spaced views at 30&deg;, 216&deg;, 288&deg;, and overhead.
         </p>
-
         <figure class="appendix-figure">
           <img class="img-fluid" alt="LIBERO multiview camera setup" src="./static/images/libero_multiview.png">
           <figcaption class="figure-caption has-text-centered">
             <strong>LIBERO multiview.</strong>
           </figcaption>
         </figure>
-
         <figure class="appendix-figure">
           <img class="img-fluid" alt="CALVIN multiview camera setup" src="./static/images/calvin_multiview.png?v=2">
           <figcaption class="figure-caption has-text-centered">
@@ -336,13 +310,11 @@
       </div>
     </div>
     <!--/ Standard occlusion-free benchmark tasks. -->
-
   </div>
 </section>
 
 <footer class="footer">
   <div class="container">
-   
     <div class="columns is-centered">
       <div class="column is-8">
         <div class="content">
@@ -354,6 +326,5 @@
     </div>
   </div>
 </footer>
-
 </body>
 </html>
